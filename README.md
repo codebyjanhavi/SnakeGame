@@ -1,4 +1,4 @@
-<img width="1093" height="912" alt="image" src="https://github.com/user-attachments/assets/e5a26ad7-d6cb-4e13-9364-eb4629e63013" /># 🐍 Snake Game
+# 🐍 Snake Game
 
 A fun and interactive **Snake Game** built using **HTML, CSS, and JavaScript**.  
 The player controls a snake, eats food to grow longer, and tries to achieve the highest score without hitting walls or itself.
@@ -48,7 +48,7 @@ The player controls a snake, eats food to grow longer, and tries to achieve the 
 ## 📸 Screenshot
 ## 📸 Screenshot
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/17b06847-4f48-436d-9fe7-7fa205a0c433" width="800">
+  <img src="https://github.com/user-attachments/assets/17b06847-4f48-436d-9fe7-7fa205a0c433" width="400">
 </p>
 
 ---
